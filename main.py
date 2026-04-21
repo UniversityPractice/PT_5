@@ -5,6 +5,9 @@ from class_order import Order
 from class_shop import Shop
 
 if __name__ == '__main__':
+
+    print("hello world")
+
     shop_1 = Shop(
         name_shop="shop_1",
         all_books_names=["book_1", "book_2"],
